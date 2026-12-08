@@ -1,0 +1,6 @@
+name: PearlMomentumRevert
+version: '${version}'
+main: dev.anja.pearlmomentumrevert.PearlMomentumRevert
+api-version: '26.3'
+author: ANJA
+description: Restores player velocity on ender-pearl teleports using Paper relative teleport flags.
